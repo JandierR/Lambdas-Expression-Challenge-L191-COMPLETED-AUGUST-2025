@@ -1,0 +1,18 @@
+This challenge is to exercise my skills with methods on Arrays and ArrayLists,
+that are targets for lambda expressions.
+
+Instructions:
+-1. Create an array of String with first names.
+-2. Include one name, which is spelled the same backwards. (ex. Anna, Bob)
+-3. Use Arrays.setAll, or List.replaceAll, to change the values in this array.
+
+-4. Using one of those two methods, perform the following functions on the elements in the array, with appropriate
+lambda expressions.
+        -Transform names to all uppercase
+        -Add a randomly generated middle initial and include a period.
+        -Add a last name that is the reverse of the first name.
+
+-5. Print your array or the array elements, after each change, using the forEach method, at least once.
+-6. Create a new modifiable ArrayList from your names array, removing any names where the last name equals the first name.
+-7. Use removeIf with a lambda expression to perform this last operation.
+
